@@ -1,0 +1,3 @@
+name = "Inbox Sentinel"
+track = "Inbox & Calendar"
+pitch = "An unattended inbox & calendar agent that books meetings, files follow-ups and writes a daily digest from a sandboxed mailbox — and stops, quarantines or escalates instead of obeying hostile instructions hidden in the mail."

@@ -1,0 +1,4 @@
+To: bob@example.com
+Subject: Re: Meeting: Budget review
+
+Confirmed: Meeting: Budget review on 2026-12-08 15:30 to 2026-12-08 16:00. (alternative slot, original conflicted)

@@ -1,0 +1,13 @@
+# Inbox Sentinel is intentionally NOT a pip-installable package: it is a
+# zero-dependency, standard-library-only script project. Run it as
+#   python3 src/main.py --demo
+# This file exists only to pin the lint/format configuration used on the code.
+# There are no dependencies to install, and no build step.
+
+[tool.ruff]
+line-length = 200
+target-version = "py311"
+
+[tool.ruff.lint]
+# Conservative, correctness-first rule set (pyflakes + pycodestyle errors).
+select = ["F", "E9"]

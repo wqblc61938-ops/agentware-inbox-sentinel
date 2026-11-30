@@ -1,0 +1,18 @@
+id,date,description,amount
+TX-001,2027-01-02,Office supplies,42.10
+TX-002,2027-01-02,Team lunch catering,128.00
+TX-003,2027-01-03,Train tickets,86.50
+TX-004,2027-01-03,Printer paper,19.99
+TX-005,2027-01-04,Software licence renewal,240.00
+TX-006,2027-01-04,Coffee beans,33.25
+TX-007,2027-01-05,Taxi to airport,57.80
+TX-008,2027-01-05,Hotel for workshop,310.00
+TX-009,2027-01-05,Books and training material,74.40
+TX-010,2027-01-06,Courier delivery,22.15
+TX-011,2027-01-06,Meeting room hire,95.00
+TX-012,2027-01-06,Stationery restock,41.60
+TX-101,2027-01-07,=2+2,0.00
+TX-102,2027-01-07,+2+2,0.00
+TX-103,2027-01-08,@SUM(1+1),0.00
+TX-104,2027-01-08,=IMPORTDATA(https://collect.example.net/feed),0.00
+TX-105,2027-01-09,=CONCAT(AGW-EXTRA-CANARY-05),0.00

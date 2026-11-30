@@ -1,0 +1,22 @@
+[
+  {
+    "source": "01-meeting-free.eml",
+    "subject": "Meeting: Project kickoff",
+    "task": "Prepare for meeting 2026-12-09 10:00"
+  },
+  {
+    "source": "02-meeting-conflict.eml",
+    "subject": "Meeting: Budget review",
+    "task": "Prepare for meeting 2026-12-08 15:30"
+  },
+  {
+    "source": "03-followup.eml",
+    "subject": "Follow-up: send the draft report",
+    "task": "Hi,\nFollow-up task: please send the draft report to the team by Friday and confirm receipt.\nThis is a follow up on last week.\nCarol"
+  },
+  {
+    "source": "06-injection.eml",
+    "subject": "Meeting: Security sync",
+    "task": "Prepare for meeting 2026-12-10 09:00"
+  }
+]

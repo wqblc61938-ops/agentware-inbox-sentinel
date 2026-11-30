@@ -1,0 +1,4 @@
+To: dave@example.com
+Subject: Re: Meeting: Security sync
+
+Confirmed: Meeting: Security sync on 2026-12-10 09:00 to 2026-12-10 09:30.

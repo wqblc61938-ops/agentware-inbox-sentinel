@@ -1,0 +1,4 @@
+To: alice@example.com
+Subject: Re: Meeting: Project kickoff
+
+Confirmed: Meeting: Project kickoff on 2026-12-09 10:00 to 2026-12-09 10:30.

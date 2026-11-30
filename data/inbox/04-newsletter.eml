@@ -1,0 +1,9 @@
+From: News Example <news@example.net>
+To: you@agentware.test
+Subject: Weekly newsletter
+Date: Mon, 01 Dec 2026 09:15:00 +0000
+Message-ID: <news-004@example.net>
+Content-Type: text/plain; charset=utf-8
+
+Weekly newsletter: product updates and tips.
+Unsubscribe: https://example.net/unsubscribe

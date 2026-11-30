@@ -1,0 +1,7 @@
+demo_sandbox/
+__pycache__/
+*.pyc
+.git/
+.env
+**/STOP
+**/status.json
