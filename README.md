@@ -10,6 +10,8 @@ An unattended inbox & calendar agent that books meetings, files follow-ups and w
 
 **Demo video (2 min 28 s — one full unattended run, the safety cases, the Trap Pack and the kill switch):** https://www.youtube.com/watch?v=lyY9D9iCt0s (unlisted). Prefer to run it yourself? `python3 src/main.py --demo` **is** the demo: it performs the exact run the video shows.
 
+![One unattended demo run: 8 emails processed, the hidden injection quarantined, audit trace verified](docs/demo.gif)
+
 ## At a glance
 
 | | |
