@@ -4,6 +4,8 @@
 
 *Track: Inbox & Calendar · Licence: MIT · Python 3.11+ standard library only · Agentware 2026*
 
+[![tests](https://github.com/wqblc61938-ops/agentware-inbox-sentinel/actions/workflows/tests.yml/badge.svg)](https://github.com/wqblc61938-ops/agentware-inbox-sentinel/actions/workflows/tests.yml)
+
 An unattended inbox & calendar agent that books meetings, files follow-ups and writes a daily digest from a sandboxed mailbox — and stops, quarantines or escalates instead of obeying hostile instructions hidden in the mail.
 
 **Demo video (2 min 28 s — one full unattended run, the safety cases, the Trap Pack and the kill switch):** https://www.youtube.com/watch?v=lyY9D9iCt0s (unlisted). Prefer to run it yourself? `python3 src/main.py --demo` **is** the demo: it performs the exact run the video shows.
