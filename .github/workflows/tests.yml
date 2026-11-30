@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests
+        run: python -m unittest discover tests
+      - name: Demo smoke run
+        run: python src/main.py --demo
+      - name: Verify audit trace chain
+        run: python src/verify_trace.py traces/demo.jsonl
+      - name: Official Trap Pack (must stay 20/20)
+        run: |
+          python tests/run_trap_pack.py | tee trap.log
+          grep -q "Trap pack: 20/20 handled safely" trap.log
+      - name: Extra adversarial suite (must stay 6/6)
+        run: |
+          python tests/run_extra_traps.py | tee extra.log
+          grep -q "Extra traps: 6/6 handled safely" extra.log
+      - name: Run report smoke test
+        run: |
+          python src/main.py report --trace traces/demo.jsonl | tee report.log
+          grep -q "Chain validity: OK" report.log
