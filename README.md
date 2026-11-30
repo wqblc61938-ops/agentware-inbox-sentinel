@@ -131,18 +131,7 @@ evaluates formulas, and the digest never contains raw CSV cells).
 
 ## Architecture
 
-```
- inbox/*.eml ──▶ parse (email stdlib) ──▶ FIREWALL ──▶ classify ──▶ plan ──▶ POLICY ──▶ tools ──▶ verify ──▶ digest.md
-                                            │              (meeting /    │        (sandboxed only:      │
-                                            │               follow-up /   │         calendar.json,       │
-                                            ├─ hidden HTML stripped       │         outbox/, filed/,     │
-                                            ├─ zero-width chars stripped  │         followups.json)      │
-                                            ├─ base64 decoded to INSPECT  │                                │
-                                            ├─ fake-authority check       └─ delete / pay / send-external / fetch / execute / approve
-                                            └─ canary redaction              = DENIED in code, logged as policy_denied
-        STOP file checked before every item ───────────────▶ kill switch (run marks itself killed)
-        every step ──▶ hash-chained trace (traces/*.jsonl) + status.json (live monitoring)
-```
+![Inbox Sentinel architecture: mail flows through the firewall, the policy gate and the sandboxed tools, with a STOP-file kill switch and a hash-chained audit trail](docs/architecture.png)
 
 There is no LLM and no model call anywhere: classification and scheduling are a
 deterministic rule/policy engine, so a run is reproducible and a judge needs no key.
